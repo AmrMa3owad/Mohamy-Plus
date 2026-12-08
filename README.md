@@ -1,5 +1,7 @@
 # Mohamy Plus — website
 
+[![Build](https://github.com/AmrMa3owad/Mohamy-Plus/actions/workflows/build.yml/badge.svg)](https://github.com/AmrMa3owad/Mohamy-Plus/actions/workflows/build.yml)
+
 Bilingual (English / Arabic) static website for Mohamy Plus, a legal practice in Cairo.
 Plain HTML, one stylesheet, one script. No frameworks and no runtime dependencies. Any static host works (GitHub Pages, Netlify, Cloudflare Pages, S3…).
 
